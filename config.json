@@ -1,0 +1,15 @@
+{
+    "search_params": {
+        "origin": "AMS",
+        "destination": "IST",
+        "currency": "EUR",
+        "travel_class": "ECONOMY",
+        "direct_flight": true,
+        "max_price_threshold": 172
+    },
+    "check_config": {
+        "months_to_check": 6,
+        "days_interval": 3,
+        "run_interval_hours": 1
+    }
+}
